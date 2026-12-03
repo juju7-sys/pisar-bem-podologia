@@ -1,0 +1,11 @@
+# Clínica Pisar Bem
+- [x] Site público e páginas de tratamentos, sobre e contato.
+- [x] Formulário de agendamento com validação e consulta exclusiva de datas/horários.
+- [x] Painel profissional com login RPC, cancelamento e bloqueios; credenciais somente em memória.
+- [x] Verificação visual desktop/celular, rejeição de login inválido e testes das regras.
+- [x] Conexão ao banco existente verificada; prefixo da chave pública corrigido para sb.
+- [x] Aplicar quarta a sábado e sessões de uma hora.
+- [ ] Ativar reservas reais: faltam RPCs disponibilidade_publica e criar_agendamento_publico no banco externo; conexão gerenciável necessária para criá-las e conferir permissões e atomicidade.
+- [ ] Definir início/fim do expediente e eventual intervalo: aguarda resposta da usuária.
+- [ ] Verificar painel com login válido e operações reais: aguarda sessão profissional de teste autorizada.
+- [ ] Ativar WhatsApp direto: aguarda número da profissional.

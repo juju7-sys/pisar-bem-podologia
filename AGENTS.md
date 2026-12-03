@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application rules
+- Keep shared clinic navigation and booking state in ClinicShell around the root Outlet, so every public page opens the same booking flow.
+- Keep clinic content and pure availability rules in src/lib/clinic.ts, so prices and scheduling constraints are shared and testable.
+- Use the external database's credential-validating RPCs for every professional operation; hold credentials in React memory only, never browser storage or query keys.
+- Public availability must contain only dates and times, and booking must use an atomic database RPC; never expose client records or implement check-then-insert reservations.
+- Keep media as Lovable asset pointers; omit social image tags when their URLs are relative.
